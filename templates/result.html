@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Prediction Result</title>
+
+<!-- =========================
+     CSS Styling
+========================= -->
+<style>
+    /* Overall body styling */
+    body {
+        background: #f5f8ff;               /* Light background */
+        font-family: Arial, sans-serif;    /* Font for text */
+        display: flex;                     /* Flexbox for centering */
+        justify-content: center;           /* Horizontal center */
+        align-items: center;               /* Vertical center */
+        height: 100vh;                     /* Full viewport height */
+        margin: 0;                         /* Remove default margin */
+    }
+
+    /* Container for result message */
+    .result-box {
+        background: white;
+        padding: 40px;
+        border-radius: 15px;               /* Rounded corners */
+        text-align: center;                /* Centered text */
+        width: 400px;
+        box-shadow: 0px 4px 20px rgba(0,0,0,0.15); /* Shadow for depth */
+    }
+
+    /* Styling for safe website prediction */
+    .good {
+        color: #0f9d58;                    /* Green color */
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    /* Styling for phishing website prediction */
+    .bad {
+        color: #d93025;                    /* Red color */
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    /* Button styling */
+    .btn {
+        margin-top: 25px;
+        display: block;
+        padding: 12px;
+        background: #4a90e2;               /* Blue background */
+        color: white;
+        text-decoration: none;             /* Remove underline */
+        border-radius: 10px;
+        transition: 0.3s;                  /* Smooth hover transition */
+    }
+
+    /* Hover effect for button */
+    .btn:hover {
+        background: #3578c0;
+    }
+</style>
+
+</head>
+<body>
+
+<!-- =========================
+     Result Display Container
+========================= -->
+<div class="result-box">
+
+    <!-- Conditional rendering based on prediction value from Flask -->
+    {% if prediction == "Phishing Website" %}
+        <!-- Red text if phishing -->
+        <p class="bad">{{ prediction }}</p>
+    {% else %}
+        <!-- Green text if safe -->
+        <p class="good">{{ prediction }}</p>
+    {% endif %}
+
+    <!-- Go back button -->
+    <a class="btn" href="/">Go Back</a>
+</div>
+
+</body>
+</html>

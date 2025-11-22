@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Results</title>
+
+    <!-- =========================
+         CSS Styling
+    ========================= -->
+    <style>
+        /* Overall page styling */
+        body {
+            background: #f5f8ff;       /* Light background */
+            font-family: Arial, sans-serif;
+            padding: 40px;             /* Add spacing around content */
+        }
+
+        /* Container box for results */
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 20px rgba(0,0,0,0.1); /* Soft shadow */
+        }
+
+        /* Heading styling */
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* Table styling */
+        .table {
+            width: 100%;                 /* Full width table */
+            border-collapse: collapse;   /* Remove double borders */
+            margin-top: 25px;
+        }
+
+        /* Table cells styling */
+        .table th, .table td {
+            border: 1px solid #ddd;      /* Light border */
+            padding: 8px;                /* Cell padding */
+        }
+
+        /* Button styling */
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #4a90e2;
+            color: white;
+            text-decoration: none;       /* Remove underline */
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        /* Hover effect for button */
+        .btn:hover {
+            background: #3578c0;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<!-- =========================
+     Main Result Container
+========================= -->
+<div class="box">
+
+    <!-- Heading -->
+    <h2>Prediction Results</h2>
+
+    <!-- Preview text -->
+    <p><strong>Preview of first 10 rows:</strong></p>
+
+    <!-- Table placeholder from Flask template rendering -->
+    {{ table|safe }}
+
+    <!-- Download button for full CSV -->
+    <a class="btn" href="/download">Download Full Predicted CSV</a>
+    <br><br>
+
+    <!-- Go back to home/upload page -->
+    <a class="btn" href="/">Go Back</a>
+
+</div>
+
+</body>
+</html>

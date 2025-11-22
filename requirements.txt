@@ -1,0 +1,32 @@
+# Numerical computing library
+numpy
+
+# Data manipulation and analysis
+pandas
+
+# Machine learning algorithms and utilities
+scikit-learn
+
+# Web scraping HTML/XML data (not directly used in ML, maybe for feature extraction)
+beautifulsoup4
+
+# Sending HTTP requests (for web scraping or API calls)
+requests
+
+# Data visualization library
+matplotlib
+
+# Web framework for deploying your ML model
+flask
+
+# Save/load Python objects efficiently (used for models & features)
+joblib
+
+# Gradient boosting machine learning library
+xgboost
+
+# Reading/writing YAML configuration files
+pyyaml
+
+# Data visualization library (already listed above, can remove duplicate)
+matplotlib
