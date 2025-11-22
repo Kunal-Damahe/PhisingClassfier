@@ -1,33 +1,11 @@
-# Python cache
 __pycache__/
-*.py[cod]
+*.pyc
 *.pyo
-
-# Virtual environment
+*.pyd
+.env
 venv/
-.env/
-
-# Jupyter notebook checkpoints
-.ipynb_checkpoints/
-
-# VS Code settings
-.vscode/
-
-# Logs
-*.log
-
-# OS files
+.venv/
+*.sqlite3
 .DS_Store
-Thumbs.db
-
-# Artifacts and model data
+.ipynb_checkpoints/
 artifacts/
-*.pkl
-*.model
-
-# Environment files
-*.env
-
-# Compiled files
-*.so
-*.dll
